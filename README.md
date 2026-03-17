@@ -1,1 +1,4 @@
 # requirements.txt
+
+pyTelegramBotAPI
+flask
